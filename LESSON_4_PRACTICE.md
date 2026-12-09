@@ -1,4 +1,4 @@
-# DevOps 005 - Lesson 4 Practice
+# DevOps - Lesson 4 Practice
 
 ## I. Reuse your previous group repository
 1. Create a script in `scripts/check-feature-txt.sh`
